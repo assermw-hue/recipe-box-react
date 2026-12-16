@@ -22,3 +22,12 @@ A responsive recipe management web application built with React, Vite, and React
    ```bash
    git clone [https://github.com/assermw-hue/recipe-box-react.git](https://github.com/assermw-hue/recipe-box-react.git)
    cd recipe-box-react
+## AI Usage
+
+AI tools were used during development and documentation of this project to assist with:
+
+- Debugging UI/routing issues and refining React component structure
+- Reviewing logic and edge cases alongside manual testing
+- Drafting and formatting project documentation (`README.md`)
+
+All core application architecture, features, and final code changes were reviewed, tested, and verified locally before committing to GitHub.
